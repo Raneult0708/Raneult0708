@@ -19,7 +19,7 @@ class Laurent:
     name     = "Laurent Kpessou N. VOGNITO"
     alias    = "R4n3ul7_0708"
     school   = "IFRI — Université d'Abomey-Calavi"
-    degree   = "Licence Professionnel Systèmes Embarqués & IoT (L2)"
+    degree   = "Licence Professionnel Systèmes Embarqués & IoT (L3)"
     email    = "vognitolaurent@gmail.com"
 
     focus    = [
